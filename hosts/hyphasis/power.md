@@ -2,7 +2,7 @@
 
 Keep **Balanced** for normal desktop use. On the Ryzen 7 7800X3D, AMD P-State is already in active EPP mode, with CPU boost enabled. The `powersave` governor name in this mode does **not** mean the CPU is locked to low clocks: Balanced currently requests `balance_performance`, and the CPU can still boost. Both AMD GPUs report automatic DPM. The desktop exposes a working CPU Performance profile; no ACPI platform profile was detected.
 
-Hyphasis explicitly uses `power-profiles-daemon`, which Plasma already enabled. Do not layer TLP, tuned, auto-cpufreq, or GameMode CPU/governor tuning on top of it. Leave GPU clock selection, PCIe runtime power settings, and CPU voltage at their defaults unless measurements identify a specific problem. This policy does not change firmware settings or KDE suspend and screen-lock behavior.
+Hyphasis explicitly uses `power-profiles-daemon`, which Plasma already enabled. Do not layer TLP, tuned, auto-cpufreq, or GameMode CPU/governor tuning on top of it. GameMode is installed for compatibility, but no user is granted its privileged tuning group and the renice capability is disabled. Leave GPU clock selection, PCIe runtime power settings, and CPU voltage at their defaults unless measurements identify a specific problem. This policy does not change firmware settings or KDE suspend and screen-lock behavior.
 
 ## Try Performance for one game
 

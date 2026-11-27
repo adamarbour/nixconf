@@ -3,7 +3,7 @@
 `hyphasis` is both the flake target and the configured network hostname for the current desktop (formerly the `workstation` target). See the [hardware inventory](hosts/hyphasis/README.md) for diagnostics and unverified features.
 
 - `hosts/<name>/default.nix` owns machine-specific policy, accounts, and the installed `system.stateVersion`. Each host imports its own generated `hardware-configuration.nix`; keep that file separate from hand-written settings.
-- `profiles/desktop.nix` composes the current Plasma desktop. `profiles/gaming.nix` adds Steam for [local gaming](hosts/hyphasis/gaming.md), and `profiles/server.nix` imports only shared Nix defaults. Hosts choose their profiles explicitly.
+- `profiles/desktop.nix` composes the current Plasma desktop. `profiles/gaming.nix` adds launchers, runtimes, and tools for [local gaming](hosts/hyphasis/gaming.md), and `profiles/server.nix` imports only shared Nix defaults. Hosts choose their profiles explicitly.
 - `modules/nixos/` contains reusable system modules. Import them explicitly so it's clear which hosts use them.
 - [`home/`](home/) documents Hjem's Git and GitHub setup for Adam on `hyphasis`. [`secrets/`](secrets/) documents where to wire in `sops-nix`, which is not enabled yet.
 - `dev/shell.nix` contains the Pi coding agent and development tools. Run `nix develop` and then `pi`. Follow `AGENTS.md` when using an agent.

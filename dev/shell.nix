@@ -3,7 +3,7 @@
 pkgs.mkShell {
   packages =
     (with pkgs; [
-      # Hardware inventory and diagnostics; not installed system-wide.
+      # Hardware inventory and diagnostics, also usable without the gaming profile.
       pciutils
       usbutils
       ethtool

@@ -19,6 +19,7 @@
   # Keep firmware and Mesa graphics available independently of the desktop profile.
   hardware.enableRedistributableFirmware = true;
   hardware.graphics.enable = true;
+  environment.systemPackages = [ pkgs.nvtopPackages.amd ];
 
   # One power policy manager: Plasma profiles and per-game performance holds.
   services.power-profiles-daemon.enable = true;
